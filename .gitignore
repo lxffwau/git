@@ -1,0 +1,72 @@
+# WorkBuddy 项目数据
+.workbuddy/
+
+# Windows / OneDrive
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+System Volume Information/
+~$*
+*.lnk
+*.tmp
+*.bak
+
+# C / C++（w64devkit、MinGW）
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.exe
+*.out
+*.pdb
+*.ilk
+*.idb
+*.gch
+*.d
+
+# Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+x86/
+ARM/
+ARM64/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+*.sdf
+*.opensdf
+*.psess
+*.vsp
+*.vspx
+
+# Node / 前端
+node_modules/
+dist/
+build/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 编辑器 / 其他系统
+.DS_Store
+.idea/
+*.swp
+
+# 注：.vscode/ 故意不忽略，方便把可复用的 tasks.json / launch.json 一起提交
