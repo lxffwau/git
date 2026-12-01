@@ -1,0 +1,13 @@
+# Edge 无头打印临时 profile
+_edge_tmp_profile/
+_edge_profile/
+wb_edge_pdf_*/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 生成的汇报成品（本仓库只存 skill 源码）
+汇报_*.pdf
+汇报_*.html
+_out/
